@@ -1,0 +1,33 @@
+{
+  "enemies": [
+    { "type": "basic", "x": 50, "y": 50 },
+    { "type": "basic", "x": 150, "y": 50 },
+    { "type": "basic", "x": 250, "y": 50 },
+    { "type": "basic", "x": 350, "y": 50 },
+    { "type": "basic", "x": 100, "y": 100 },
+    { "type": "basic", "x": 200, "y": 100 },
+    { "type": "fast", "x": 300, "y": 100 },
+    { "type": "fast", "x": 400, "y": 100 },
+    { "type": "basic", "x": 50, "y": 150 },
+    { "type": "basic", "x": 150, "y": 150 },
+    { "type": "fast", "x": 250, "y": 150 }
+  ],
+  "powerUps": [
+    {
+      "type": "doubleShot",
+      "x": 200,
+      "y": 180,
+      "width": 20,
+      "height": 20,
+      "duration": 5000
+    },
+    {
+      "type": "shield",
+      "x": 350,
+      "y": 180,
+      "width": 20,
+      "height": 20,
+      "duration": 5000
+    }
+  ]
+}

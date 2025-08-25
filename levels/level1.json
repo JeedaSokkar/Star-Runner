@@ -1,0 +1,9 @@
+{
+  "enemies": [
+    { "type": "basic", "x": 100, "y": 50 },
+    { "type": "basic", "x": 200, "y": 80 }
+  ],
+  "powerUps": [
+    { "type": "shield", "x": 150, "y": 200, "width": 20, "height": 20, "duration": 5000 }
+  ]
+}
